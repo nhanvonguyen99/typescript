@@ -1,0 +1,43 @@
+{
+  "name": "m14-aiservice-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for the M14 AI Service OpenAI-compatible API.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "lint": "eslint \"src/**/*.{ts,tsx}\"",
+    "test": "vitest run",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "dependencies": {
+    "@hey-api/client-fetch": "^0.7.0"
+  },
+  "devDependencies": {
+    "@hey-api/openapi-ts": "^0.55.0",
+    "@types/node": "^20.12.7",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.0",
+    "install": "^0.13.0",
+    "npm": "^11.7.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.1"
+  }
+}
